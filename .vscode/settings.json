@@ -1,0 +1,21 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.project": "maven",
+    "java.import.generatesProjectConfigurations": true,
+    "maven.projectEnabled": true,
+    "maven.executable.path": "mvn",
+    "maven.settingsFile": "",
+    "java.home": "C:\\Program Files\\Java\\jdk1.8.0_151",
+    "java.configuration.maven.userSettings": "",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports": "explicit"
+    },
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "terminal.integrated.shell.windows": "powershell.exe",
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "debug.allowBreakpointsEverywhere": true,
+    "java.debug.settings.onBuildFailureProceed": true
+}

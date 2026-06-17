@@ -1,0 +1,67 @@
+# ==================== 后端 (Spring Boot) ====================
+
+# Maven
+ai-tourism-backend/target/
+ai-tourism-backend/*.jar
+ai-tourism-backend/*.war
+
+# IDE
+ai-tourism-backend/.idea/
+ai-tourism-backend/*.iml
+ai-tourism-backend/.vscode/
+
+# 日志
+ai-tourism-backend/logs/
+ai-tourism-backend/*.log
+
+# 配置文件（包含API Key等敏感信息）
+ai-tourism-backend/src/main/resources/application.yml
+ai-tourism-backend/src/main/resources/application-*.yml
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# ==================== 前端 (Vue 2) ====================
+
+# 依赖
+ai-tourism-frontend/node_modules/
+
+# 构建输出
+ai-tourism-frontend/dist/
+ai-tourism-frontend/build/
+
+# IDE
+ai-tourism-frontend/.idea/
+ai-tourism-frontend/.vscode/
+
+# 日志
+ai-tourism-frontend/npm-debug.log*
+ai-tourism-frontend/yarn-debug.log*
+ai-tourism-frontend/yarn-error.log*
+
+# 环境变量
+ai-tourism-frontend/.env.local
+ai-tourism-frontend/.env.*.local
+
+# 测试覆盖率
+ai-tourism-frontend/coverage/
+
+# ==================== 通用 ====================
+
+# Git
+.git/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# API测试记录
+test-results/
+
+# 文档生成
+docs/api/

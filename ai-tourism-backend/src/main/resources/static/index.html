@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI智能旅游规划平台 - 启动成功</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Microsoft YaHei', 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 900px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: slideUp 0.5s ease-out;
+        }
+        
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            color: #667eea;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .header .status {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #10b981;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        
+        .status::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: white;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h2 {
+            color: #333;
+            font-size: 20px;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        .links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .link-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+        
+        .link-card .icon {
+            font-size: 32px;
+        }
+        
+        .link-card .info h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .link-card .info p {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+        
+        .api-list {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        
+        .api-item {
+            padding: 10px;
+            margin-bottom: 10px;
+            background: white;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+            font-family: 'Courier New', monospace;
+            font-size: 13px;
+        }
+        
+        .api-item .method {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .method.get { background: #10b981; color: white; }
+        .method.post { background: #3b82f6; color: white; }
+        .method.put { background: #f59e0b; color: white; }
+        .method.delete { background: #ef4444; color: white; }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e5e7eb;
+            color: #6b7280;
+            font-size: 14px;
+        }
+        
+        .tips {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        .tips strong {
+            color: #92400e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌍 AI智能旅游规划平台</h1>
+            <div class="status">服务运行中</div>
+        </div>
+        
+        <div class="section">
+            <h2>🚀 快速访问</h2>
+            <div class="links">
+                <a href="test-api.html" class="link-card" target="_blank">
+                    <div class="icon">🧪</div>
+                    <div class="info">
+                        <h3>API测试页面</h3>
+                        <p>可视化测试所有接口</p>
+                    </div>
+                </a>
+                
+                <a href="http://localhost:8080/api/attractions?page=1&size=10" class="link-card" target="_blank">
+                    <div class="icon">🏞️</div>
+                    <div class="info">
+                        <h3>景点列表API</h3>
+                        <p>查看景点数据</p>
+                    </div>
+                </a>
+                
+                <a href="http://localhost:8080/api/stats/destination-ranking" class="link-card" target="_blank">
+                    <div class="icon">📊</div>
+                    <div class="info">
+                        <h3>统计数据API</h3>
+                        <p>目的地热度排行</p>
+                    </div>
+                </a>
+                
+                <a href="https://platform.deepseek.com" class="link-card" target="_blank" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="icon">🤖</div>
+                    <div class="info">
+                        <h3>DeepSeek平台</h3>
+                        <p>获取API Key</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>📋 主要API接口</h2>
+            <div class="api-list">
+                <div class="api-item">
+                    <span class="method post">POST</span>
+                    /api/auth/login - 用户登录
+                </div>
+                <div class="api-item">
+                    <span class="method post">POST</span>
+                    /api/auth/register - 用户注册
+                </div>
+                <div class="api-item">
+                    <span class="method get">GET</span>
+                    /api/attractions - 景点列表
+                </div>
+                <div class="api-item">
+                    <span class="method get">GET</span>
+                    /api/itinerary/history?userId=1 - 行程历史
+                </div>
+                <div class="api-item">
+                    <span class="method post">POST</span>
+                    /api/ai/chat - AI对话
+                </div>
+                <div class="api-item">
+                    <span class="method get">GET</span>
+                    /api/stats/destination-ranking - 目的地热度
+                </div>
+            </div>
+        </div>
+        
+        <div class="tips">
+            <strong>💡 提示:</strong> 
+            首次使用AI功能前，请在 application.yml 中配置 DeepSeek API Key。
+            获取地址: <a href="https://platform.deepseek.com" target="_blank">https://platform.deepseek.com</a>
+        </div>
+        
+        <div class="footer">
+            <p>后端服务端口: 8080 | 技术栈: Spring Boot 2.7 + MySQL 8.0 + DeepSeek AI</p>
+            <p style="margin-top: 10px;">项目文档: README.md | IDEA_QUICK_START.md</p>
+        </div>
+    </div>
+</body>
+</html>

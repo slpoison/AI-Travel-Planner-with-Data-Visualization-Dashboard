@@ -1,0 +1,141 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Initialize Database",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "Get-Content '${workspaceFolder}/ai-tourism-backend/src/main/resources/init.sql' -Encoding UTF8 | mysql -u root -p123456 --default-character-set=utf8mb4"
+            ],
+            "cwd": "${workspaceFolder}",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Maven Compile",
+            "type": "shell",
+            "command": "mvn",
+            "args": [
+                "compile",
+                "-f",
+                "ai-tourism-backend/pom.xml"
+            ],
+            "cwd": "${workspaceFolder}",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": [
+                "$maven"
+            ]
+        },
+        {
+            "label": "Maven Clean",
+            "type": "shell",
+            "command": "mvn",
+            "args": [
+                "clean",
+                "-f",
+                "ai-tourism-backend/pom.xml"
+            ],
+            "cwd": "${workspaceFolder}",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Maven Package",
+            "type": "shell",
+            "command": "mvn",
+            "args": [
+                "package",
+                "-DskipTests",
+                "-f",
+                "ai-tourism-backend/pom.xml"
+            ],
+            "cwd": "${workspaceFolder}",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": [
+                "$maven"
+            ]
+        },
+        {
+            "label": "NPM Install",
+            "type": "shell",
+            "command": "npm",
+            "args": [
+                "install"
+            ],
+            "cwd": "${workspaceFolder}/ai-tourism-frontend",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Frontend Build",
+            "type": "shell",
+            "command": "npm",
+            "args": [
+                "run",
+                "build"
+            ],
+            "cwd": "${workspaceFolder}/ai-tourism-frontend",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Start Backend",
+            "type": "shell",
+            "command": "mvn",
+            "args": [
+                "spring-boot:run",
+                "-f",
+                "ai-tourism-backend/pom.xml"
+            ],
+            "cwd": "${workspaceFolder}",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Start Frontend",
+            "type": "shell",
+            "command": "npm",
+            "args": [
+                "run",
+                "serve"
+            ],
+            "cwd": "${workspaceFolder}/ai-tourism-frontend",
+            "group": "build",
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        }
+    ]
+}

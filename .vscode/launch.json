@@ -1,0 +1,73 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "AiTourismApplication",
+            "request": "launch",
+            "mainClass": "com.ai.tourism.AiTourismApplication",
+            "projectName": "ai-tourism-backend",
+            "args": "",
+            "env": {
+                "DEEPSEEK_API_KEY": "sk-xxx-your-api-key",
+                "MINIMAX_API_KEY": "sk-cp-q24_v6lpvVlwEQEr3Qm2mWFP05VbzY1VMCxN191d0e8S1SMdZIbooxBIHc8HpWc05YJShiO21ex6VxVAq8GrKpoHuXdNftb2VaU4y_ShtP2Y9m-5caj8gTc",
+                "BAIDU_MAP_AK": "A3Co9HKKQk6ubK9sVD2XUbyrOK2KNylP",
+                "WEATHER_API_KEY": "8Y6uhr6iuAkAo5ulrwUIzSnBi2OwMGeI"
+            },
+            "cwd": "${workspaceFolder}/ai-tourism-backend",
+            "console": "integratedTerminal",
+            "stopOnEntry": false,
+            "internalConsoleOptions": "neverOpen"
+        },
+        {
+            "type": "java",
+            "name": "AiTourismApplication Debug",
+            "request": "launch",
+            "mainClass": "com.ai.tourism.AiTourismApplication",
+            "projectName": "ai-tourism-backend",
+            "args": "",
+            "env": {
+                "DEEPSEEK_API_KEY": "sk-xxx-your-api-key",
+                "MINIMAX_API_KEY": "sk-cp-q24_v6lpvVlwEQEr3Qm2mWFP05VbzY1VMCxN191d0e8S1SMdZIbooxBIHc8HpWc05YJShiO21ex6VxVAq8GrKpoHuXdNftb2VaU4y_ShtP2Y9m-5caj8gTc",
+                "BAIDU_MAP_AK": "A3Co9HKKQk6ubK9sVD2XUbyrOK2KNylP",
+                "WEATHER_API_KEY": "8Y6uhr6iuAkAo5ulrwUIzSnBi2OwMGeI"
+            },
+            "cwd": "${workspaceFolder}/ai-tourism-backend",
+            "console": "integratedTerminal",
+            "stopOnEntry": false,
+            "internalConsoleOptions": "neverOpen",
+            "sourceMaps": true
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Frontend Dev Server",
+            "program": "${workspaceFolder}/ai-tourism-frontend/node_modules/@vue/cli-service/bin/vue-cli-service.js",
+            "args": ["serve"],
+            "cwd": "${workspaceFolder}/ai-tourism-frontend",
+            "console": "integratedTerminal",
+            "stopOnEntry": false,
+            "internalConsoleOptions": "neverOpen",
+            "runtimeExecutable": "npx"
+        },
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Frontend Build",
+            "program": "${workspaceFolder}/ai-tourism-frontend/node_modules/@vue/cli-service/bin/vue-cli-service.js",
+            "args": ["build"],
+            "cwd": "${workspaceFolder}/ai-tourism-frontend",
+            "console": "integratedTerminal",
+            "stopOnEntry": false,
+            "internalConsoleOptions": "neverOpen",
+            "runtimeExecutable": "npx"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Full Stack",
+            "configurations": ["AiTourismApplication", "Frontend Dev Server"],
+            "preLaunchTask": "Initialize Database"
+        }
+    ]
+}
